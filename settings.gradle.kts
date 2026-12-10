@@ -1,4 +1,4 @@
-rootProject.name = "Pillion"
+rootProject.name = "Pillion v3"
 
 pluginManagement {
     repositories {
