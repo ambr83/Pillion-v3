@@ -8,7 +8,7 @@ plugins {
 }
 
 android {
-    namespace = "app.pillion"
+    namespace = "app.pillion.v3"
     compileSdk = libs.versions.android.compileSdk.get().toInt()
 
     defaultConfig {
